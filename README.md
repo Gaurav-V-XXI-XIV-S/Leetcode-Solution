@@ -301,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Gaurav-V-XXI-XIV-S/Leetcode-Solution/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Gaurav-V-XXI-XIV-S/Leetcode-Solution/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Gaurav-V-XXI-XIV-S/Leetcode-Solution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/Gaurav-V-XXI-XIV-S/Leetcode-Solution/tree/master/0278-first-bad-version) |
 | [1004-max-consecutive-ones-iii](https://github.com/Gaurav-V-XXI-XIV-S/Leetcode-Solution/tree/master/1004-max-consecutive-ones-iii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Gaurav-V-XXI-XIV-S/Leetcode-Solution/tree/master/3312-sorted-gcd-pair-queries) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Gaurav-V-XXI-XIV-S/Leetcode-Solution/tree/master/3501-maximize-active-section-with-trade-ii) |
@@ -701,4 +702,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Gaurav-V-XXI-XIV-S/Leetcode-Solution/tree/master/2213-longest-substring-of-one-repeating-character) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Gaurav-V-XXI-XIV-S/Leetcode-Solution/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
